@@ -21,8 +21,8 @@ android {
         applicationId = "com.djcohen.licht"
         minSdk = 30
         targetSdk = 36
-        versionCode = 6
-        versionName = "1.2.0"
+        versionCode = 7
+        versionName = "1.2.1"
         ndk { abiFilters += listOf("arm64-v8a") }
     }
 

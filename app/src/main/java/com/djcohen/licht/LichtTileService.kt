@@ -21,7 +21,10 @@ open class LichtTileService : TileService() {
 
     private val main = Handler(Looper.getMainLooper())
 
-    override fun onTileAdded() = render(null)
+    override fun onTileAdded() {
+        WeeklyRefresh.schedule(applicationContext)
+        render(null)
+    }
 
     override fun onStartListening() {
         // Show what is cached right away, then refresh from the network.

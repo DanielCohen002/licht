@@ -13,6 +13,7 @@ Package name `com.djcohen.licht`. Needs Android 11 or newer.
 What it does:
 
 - **Tile:** "Candles 4:22 / Ends Sat 5:22" for the nearest upcoming Friday and Saturday. It moves to the next week once Shabbos ends. Tap it to open the page.
+- **Weekly refresh:** every Friday at 12:01 am the app re-reads your location and refreshes the tile on its own. For the location part to work with the app closed, set Location permission to "Allow all the time".
 - **Mini tile:** "Licht mini" is a second tile for the half-size slot (Android 17 lets a tile take half the width). A half-size tile shows only its icon, so Licht mini draws the two times in the icon. If you stretch it to full size it says "Use Licht tile for full size". Android doesn't tell an app which size a tile is, so this is two tiles instead of one that switches.
 - **Page:** scrolling weeks with English and Hebrew dates, sunset and the weekly parsha. The upcoming week is highlighted.
 - **Times from:** Chabad.org's public zmanim feed (18 minutes before sunset, rounded) or Hebcal's Shabbat API, switchable in Settings. The parsha comes from Hebcal in both modes. If the network is down, the app falls back to a local sun calculation that matches Chabad's rules (candles 18 minutes before sunset, Shabbos ends at 8.5 degrees).

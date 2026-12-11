@@ -54,6 +54,7 @@ class MainActivity : Activity() {
         }
         web.loadUrl("file:///android_asset/index.html")
 
+        WeeklyRefresh.schedule(applicationContext)
         if (!Loc.hasPermission(this)) requestPermissions(arrayOf(Loc.PERM), 1)
 
         // Back closes the location sheet first, then leaves the app.
